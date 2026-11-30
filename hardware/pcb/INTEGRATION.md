@@ -10,6 +10,8 @@
 | AC current channels | Not routed on R9 | GPIO35 / GPIO32 / GPIO33 defined in firmware | No R9 connector or board input |
 | Bluetooth SPP | Application protocol depends on firmware | Firmware advertises ESP32_AC_SMART and text packets | Protocol still needs end-to-end device verification |
 
+The R10 files currently available in this repository are a Gerber/drill archive only; no native schematic/PCB or DRC report was supplied. Its Gerbers include 0.25 mm trace strokes and the job file allows 0.2 mm clearances, so it cannot satisfy the stated 1 mm track/clearance requirement as delivered. Its drill report specifies 86 plated holes and 4 unplated mounting holes. Do not assume R9 pin mapping or fabrication assumptions apply to R10.
+
 ## Before calling the system integrated
 
 1. Select the exact PCB revision and confirm its outline with the engineer.

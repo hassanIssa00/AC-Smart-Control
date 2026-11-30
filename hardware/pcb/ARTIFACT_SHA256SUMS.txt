@@ -1,5 +1,6 @@
 SHA-256 checksums for key PCB sources and handoff files
 
+678f75ccf71df92d60d764822b72a6fd3e790c9b644405f53f62de3e316f7851  R10-double-layer-PTH-archive/ClimaSmart_R10_Gerber_Drill.zip
 ac5c2060a0e27ae045e509d0c7f3f590b63252fdfeb37d540de72a46203f61ed  R7-single-layer/ClimaSmart_ESP32_RevA_PRINT_READY_R7_SINGLE_LAYER_NO_MASK_2026-11-19.zip
 3e5b846c42c22c8196d27cae5c9158122aac876b9d583e99b782b05f36e1c835  R7-single-layer/project/ClimaSmart_ESP32_RevA.kicad_pcb
 c0c33b647eecba531f2375d9452acb78981657f01fa51afb7896a29e28457671  R7-single-layer/project/output/pdf/ClimaSmart_R7_Trace_Layout_Review.pdf

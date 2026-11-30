@@ -299,6 +299,6 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 ## PCB design and hardware handoff
 
-KiCad source projects, R7/R8/R9 revision archives, fabrication notes, DRC/ERC evidence, BOMs, assembly PDFs, and true-scale layout references are organized under [hardware/pcb](hardware/pcb/README.md).
+KiCad source projects, R7/R8/R9 revision archives, the R10 Gerber/drill archive, fabrication notes, DRC/ERC evidence, BOMs, assembly PDFs, and true-scale layout references are organized under [hardware/pcb](hardware/pcb/README.md).
 
-> **Integration warning:** The current firmware pin map does not match the R9 PCB: firmware uses DHT22 GPIO4 and relay GPIO2, while R9 routes them to GPIO5 and GPIO18. Both use GPIO34 for the water sensor. The R9 board also has no connectors for the firmware's three current-sensor inputs. See the [integration checklist](hardware/pcb/INTEGRATION.md) and resolve these differences before connecting or commissioning hardware.
+> **Integration warning:** The current firmware pin map does not match the R9 PCB: firmware uses DHT22 GPIO4 and relay GPIO2, while R9 routes them to GPIO5 and GPIO18. Both use GPIO34 for the water sensor. The R9 board also has no connectors for the firmware's three current-sensor inputs. R10 manufacturing files are included, but its native source was not supplied, so its pin mapping and electrical connectivity are not verified. R10's copper Gerbers use 0.25 mm traces and the embedded job rules allow 0.2 mm clearances, below the stated 1 mm manufacturing requirement. See the [integration checklist](hardware/pcb/INTEGRATION.md) and [R10 review notes](hardware/pcb/R10-double-layer-PTH-archive/README.md) before selecting or commissioning hardware.
