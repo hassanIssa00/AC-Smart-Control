@@ -1,0 +1,28 @@
+ClimaSmart ESP32 Rev A — Fabrication Release R9
+
+METANOIA PROCESS: DOUBLE-SIDED COPPER, NO PLATED THROUGH HOLES.
+Do not plate any drilled hole. Use the single combined ALL_NPTH Excellon drill file in this release.
+
+Board: 104 x 92 mm, FR-4, 2 copper layers.
+ESP32 socket footprint: RAM ESP-32S 30-pin board only; install with USB facing the board's marked lower edge. Do not substitute another 30-pin pinout.
+Gerbers: F.Cu, B.Cu, F.Mask, B.Mask, F.Silkscreen, B.Silkscreen, Edge.Cuts.
+Minimum routed track width: 1.00 mm.
+Minimum copper clearance: 1.00 mm.
+Interlayer hand-wire locations: 2 holes, 0.60 mm drill, 1.40 mm copper lands.
+All drilled holes: NPTH, including all component-lead holes and mounting holes.
+
+ASSEMBLY REQUIREMENT:
+There is no conductive plating inside any hole. All component-pin routes are on B.Cu; install components on the top face and solder their leads to the B.Cu lands from the bottom face. Do not rely on a top copper land around any NPTH component hole for electrical continuity. The only F.Cu route is the 3V3 trace between the two dedicated stitch holes.
+Install one solid tinned copper wire jumper through each of the two interlayer stitch holes and solder each jumper to its top and bottom copper land. Do not leave either stitch hole unbridged. Soldering access on both faces is required for these two stitch wires only.
+The solder-mask Gerbers expose copper lands on both sides. Keep the lands exposed during fabrication. The top lands under the ESP32 female sockets are inaccessible after the sockets are installed; their electrical routing is on B.Cu and their connection is made by bottom-side solder.
+
+Hole summary, all unplated:
+0.60 mm x 2; 0.80 mm x 11; 1.00 mm x 42; 1.60 mm x 4; 3.20 mm x 4. Total 63 hits.
+
+The 1.00 mm drill / 1.50 mm copper land combination on the 2.54 mm headers preserves 1.04 mm copper-to-copper clearance. Its 0.25 mm radial land is for NPTH pads; please confirm it is accepted for this non-plated assembly process. Do not enlarge those lands without rechecking the 1.00 mm clearance requirement.
+
+Please confirm before production: all holes are NPTH; mask opens the copper lands on both faces; copper finish can be hand soldered on both faces; the factory will hand solder all component leads from the bottom face; and the factory will install and solder the two stitch wires from both faces.
+If assembly is included, install the exact RAM ESP-32S 30-pin module with USB toward the marked lower board edge; confirm the displayed GPIO order before soldering.
+
+LOW-VOLTAGE DC ONLY. No AC mains on this PCB.
+

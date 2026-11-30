@@ -1,0 +1,15 @@
+R8 fabrication package verification
+PASS fresh export: ClimaSmart_ESP32_RevA-F_Cu.gtl
+PASS fresh export: ClimaSmart_ESP32_RevA-B_Cu.gbl
+PASS fresh export: ClimaSmart_ESP32_RevA-F_Mask.gts
+PASS fresh export: ClimaSmart_ESP32_RevA-B_Mask.gbs
+PASS fresh export: ClimaSmart_ESP32_RevA-F_Silkscreen.gto
+PASS fresh export: ClimaSmart_ESP32_RevA-B_Silkscreen.gbo
+PASS fresh export: ClimaSmart_ESP32_RevA-Edge_Cuts.gm1
+PASS fresh export: ClimaSmart_ESP32_RevA-PTH.drl
+PASS fresh export: ClimaSmart_ESP32_RevA-NPTH.drl
+PASS ZIP CRC and exact ten-member allowlist
+PASS all ZIP members match print_package byte-for-byte
+PASS drill split: 59 PTH, 4 NPTH
+PASS Gerber set includes F/B copper, F/B mask, F/B silkscreen, and Edge.Cuts
+R8 ZIP SHA256: 1DFDDD803438EAD30326E6832649D6ACD7AAD2E9DD21F8916BBBEBB5AA280974

@@ -1,0 +1,24 @@
+ClimaSmart ESP32 Rev A - R7 fabrication notes
+
+This is a one-sided copper fabrication candidate prepared to match the factory's message: "we only print single layer copper traces only without solder mask".
+
+Files in this archive:
+- ClimaSmart_ESP32_RevA-B_Cu.gbl: the only copper artwork (bottom copper / B.Cu).
+- ClimaSmart_ESP32_RevA-Edge_Cuts.gm1: closed 104 x 92 mm board outline.
+- ClimaSmart_ESP32_RevA-NPTH.drl: one unified Excellon file with all 61 drill hits. The Excellon file intentionally has no mixed-plating attributes; treat every hit as non-plated.
+
+Required manufacturing interpretation:
+1. Fabricate one copper side only, using the supplied B.Cu Gerber as the sole copper artwork.
+2. Do not add or infer a top copper layer.
+3. Do not plate any drilled hole. The 61 drill hits include 57 component-lead holes and 4 mounting holes; the component copper lands are on the B.Cu face for soldering from that face.
+4. No solder-mask or silkscreen layers are supplied.
+5. Confirm the exposed-copper surface finish is solderable and suitable for assembly without solder mask.
+6. Confirm the factory accepts the supplied closed outline and unified all-holes Excellon file before starting.
+
+Design checks performed with KiCad 10.0.8:
+- PCB DRC with all severities and schematic parity: 0 violations, 0 unconnected items, 0 parity issues.
+- Schematic ERC: 0 violations.
+- All routed segments are B.Cu and >= 1.00 mm wide; board rules are >= 1.00 mm clearance and >= 1.00 mm track width.
+- No vias or cross-layer wire stitches remain.
+
+This note defines the intended CAM interpretation. Obtain the factory's confirmation before payment or fabrication. CAD checks are not a physical prototype or powered functional test.

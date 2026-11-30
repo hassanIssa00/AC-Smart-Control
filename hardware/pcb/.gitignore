@@ -1,0 +1,6 @@
+# KiCad local files to omit
+**/*.kicad_prl
+**/*.lck
+**/*-backups/
+**/tmp/
+**/__pycache__/

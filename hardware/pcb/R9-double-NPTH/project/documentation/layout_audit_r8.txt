@@ -1,0 +1,21 @@
+ClimaSmart ESP32 Rev A - R8 double-layer PTH layout audit
+Board: 104.000 x 92.000 mm
+Copper tracks: {'B.Cu': 70, 'F.Cu': 1}; minimum width 1.000 mm
+Minimum board clearance/track rule: 1.000/1.000 mm
+Default netclass clearance/width: 1.000/1.000 mm
+Zone clearance: 1.000 mm
+Vias: 2; geometry: ['1.40/0.60 mm', '1.40/0.60 mm']
+Drilled pads by type: {0: 57, 3: 4}; zones: 2
+PASS tracks_only_on_F_and_B_copper
+PASS expected_route_layer_counts
+PASS all_tracks_at_least_1mm
+PASS two_through_vias
+PASS vias_1_4mm_by_0_6mm
+PASS board_clearance_and_track_rules_1mm
+PASS default_netclass_1mm_clearance_and_width
+PASS zone_clearance_1mm
+PASS default_via_rules_1_4_by_0_6mm
+PASS all_zones_on_B_Cu
+PASS SMD_pads_on_B_Cu
+PASS 57_PTH_and_4_NPTH_component_holes
+PASS outline_104x92mm

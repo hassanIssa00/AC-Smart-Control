@@ -150,6 +150,10 @@ sequenceDiagram
 
 ---
 
+## PCB Integration Status - 2026-11-30
+
+The hardware pin table in this README describes the firmware configuration currently in this repository (DHT22 GPIO4, water GPIO34, relay GPIO2). It does **not** describe the R9 PCB, which routes DHT22 to GPIO5, water to GPIO34, and relay control to GPIO18 through a transistor driver. R9 also has no inputs for the firmware current channels on GPIO35/32/33. Review [the PCB package](hardware/pcb/README.md) and [integration checklist](hardware/pcb/INTEGRATION.md) before using this app/firmware with any board.
+
 ## 🔌 Hardware Schematics & Pin Mapping
 
 ```text
@@ -292,3 +296,9 @@ The built-in PDF service generates a professional, high-resolution engineering r
 ## 📄 License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for full details.
+
+## PCB design and hardware handoff
+
+KiCad source projects, R7/R8/R9 revision archives, fabrication notes, DRC/ERC evidence, BOMs, assembly PDFs, and true-scale layout references are organized under [hardware/pcb](hardware/pcb/README.md).
+
+> **Integration warning:** The current firmware pin map does not match the R9 PCB: firmware uses DHT22 GPIO4 and relay GPIO2, while R9 routes them to GPIO5 and GPIO18. Both use GPIO34 for the water sensor. The R9 board also has no connectors for the firmware's three current-sensor inputs. See the [integration checklist](hardware/pcb/INTEGRATION.md) and resolve these differences before connecting or commissioning hardware.

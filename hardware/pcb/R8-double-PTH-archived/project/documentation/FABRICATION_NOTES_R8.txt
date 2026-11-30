@@ -1,0 +1,28 @@
+ClimaSmart ESP32 Rev A - R8 double-layer PTH fabrication notes
+
+Please fabricate this as a conventional two-sided copper PCB with plated through holes (PTH), solder mask on both sides, and the supplied silkscreen and outline.
+
+Required files in this archive:
+- ClimaSmart_ESP32_RevA-F_Cu.gtl: front copper
+- ClimaSmart_ESP32_RevA-B_Cu.gbl: bottom copper
+- ClimaSmart_ESP32_RevA-F_Mask.gts and ClimaSmart_ESP32_RevA-B_Mask.gbs: solder mask
+- ClimaSmart_ESP32_RevA-F_Silkscreen.gto and ClimaSmart_ESP32_RevA-B_Silkscreen.gbo: silkscreen
+- ClimaSmart_ESP32_RevA-Edge_Cuts.gm1: closed board outline, 104 x 92 mm
+- ClimaSmart_ESP32_RevA-PTH.drl: 59 plated drill hits, including the two 0.60 mm plated vias
+- ClimaSmart_ESP32_RevA-NPTH.drl: 4 unplated 3.20 mm mounting holes
+
+Design-rule requirements:
+- Minimum copper track width: 1.00 mm
+- Minimum copper clearance: 1.00 mm
+- Via copper diameter / drill: 1.40 mm / 0.60 mm
+
+There are no hand-soldered wire stitches in R8. The two interlayer links are standard plated through vias. Use the supplied PTH and NPTH drill files as separated; do not reinterpret the 59 PTH holes as NPTH.
+
+Please confirm your CAM preview recognizes two copper layers, both solder-mask layers, the two vias as plated, and the four mounting holes as unplated. Please also confirm your solderable surface finish and that your process accepts the 1.00 mm track/clearance rules before starting.
+
+KiCad 10.0.8 verification:
+- Full PCB DRC and schematic parity: 0 violations, 0 unconnected items, 0 parity issues.
+- Schematic ERC: 0 errors, 0 warnings.
+- Native layout: 70 B.Cu segments, 1 F.Cu segment, 2 through vias at 1.40/0.60 mm.
+
+CAD checks do not replace a physical prototype inspection and powered test.

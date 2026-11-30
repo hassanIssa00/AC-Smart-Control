@@ -1,0 +1,51 @@
+Metanoia - قدرات التصنيع
+https://metanoia-eg.com/capabilities/
+مرجع إعداد الدبل لاير بدون PTH؛ حدود المقاس والحفر والمسارات والخلوص حسب صفحة القدرات وقت المراجعة.
+
+KiCad 10 - PCB Editor/Fabrication Outputs
+https://docs.kicad.org/10.0/ast/pcbnew/pcbnew.pdf
+شرح تصدير Gerber والحفر وملفات التصنيع؛ راجع الطبقات والحفر في عارض Gerber.
+
+Espressif - ESP32 Datasheet
+https://documentation.espressif.com/esp32_datasheet_en.html
+GPIO34 مدخل فقط وADC1_CH6؛ GPIO18 وGPIO5 إشارات GPIO.
+
+Espressif - ESP32-DevKitC Pinout
+https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html
+مرجع رسمي للمخاطر عند استبدال لوحات DevKit؛ ترتيب الأرجل قد يختلف بين العائلات، لذا حُددت لوحة RAM ESP-32S 30pin بعينها.
+
+RAM - ESP32S 30pin
+https://www.ram-e-shop.com/shop/kit-esp32-esp32s-30pin-esp-32s-30pin-development-board-wifi-bluetooth-with-new-cp2102-chip-7433
+القطعة المقترحة للتجميع؛ صفحة الموقع تعرض موديل 30pin بمتحكم ESP-WROOM-32 وCP2102.
+
+Same Sky/CUI TB007-508
+https://www.sameskydevices.com/product/resource/tb007-508.pdf
+مرجع ميكانيكي للبلوك الطرفي الأفقي TB007-508-02، نقطتان، pitch 5.08mm.
+
+FARES FB-0077 5V Buck
+https://v2.fares-pcb.com/shop/power-management/5v-3a-dc-dc-buck-converter-module-lm2596/
+صفحة FARES الحالية: خرج ثابت 5V، دخل 7–40V، حتى 3A، ترتيب IN/GND/OUT مثل 7805؛ أبعاد الصفحة 23×15mm.
+
+RAM - DHT22
+https://www.ram-e-shop.com/shop/sen-dht22-sen-dht-22-am2302-precision-temperature-humidity-sensor-asair-r-original-brand-7092?category=165
+مرجع شراء مقترح لحساس AM2302؛ المخزون/السعر يتغيران.
+
+RAM - C43 water sensor
+https://www.ram-e-shop.com/shop/kit-c43-water-sensor-c43-water-level-sensor-liquid-water-droplet-depth-detection-7157
+صفحة RAM تذكر تشغيل 3–5V وخرج تماثلي؛ استخدم 3.3V مع ESP32.
+
+RAM - KIT.M2 relay
+https://www.ram-e-shop.com/shop/kit-m2-1relay-1-output-relay-module-works-on-5v-signal-sku-kit-m2-7077
+موديول 5V بإعداد HIGH/LOW؛ الصفحة تشرح اختيار LOW trigger.
+
+ST - 1N5822 Datasheet
+https://www.st.com/resource/en/datasheet/1n5822.pdf
+مرجع دايود شوتكي 3A/40V وحزمة DO-201AD.
+
+KiCad forum - مراجعة قبل الإرسال
+https://forum.kicad.info/t/any-thoughts-on-how-to-ensure-i-didnt-make-some-rookie-mistake-before-sending-it-to-a-board-house/16253
+تجارب المشاركين تؤكد أهمية مراجعة ملفات Gerber والحفر ومقاس ثقوب القطع والمحاذاة، وليس الاكتفاء بصورة 3D أو DRC.
+
+r/KiCad - فحوص قبل التصنيع
+https://www.reddit.com/r/KiCad/comments/1rqsb4j/what_checks_do_you_normally_do_before_sending_a/
+تجارب مستخدمين عن أخطاء الطبقات والماسك واتجاهات Gerber وضرورة مراجعة ملفات الإنتاج؛ هذه تجارب فردية وليست مواصفة مصنع.

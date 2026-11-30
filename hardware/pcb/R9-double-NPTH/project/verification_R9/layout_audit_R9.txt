@@ -1,0 +1,17 @@
+ClimaSmart ESP32 Rev A � R9 static layout audit
+Outline: 104.000 x 92.000 mm
+Copper segments by layer: {'B.Cu': 70, 'F.Cu': 1}; minimum segment width 1.000 mm
+Via count and geometry: 2; [(1.4, 0.6), (1.4, 0.6)]
+Component drill hits: {'0.80': 9, '1.00': 42, '3.20': 4, '0.90': 2, '1.60': 4}; copper lands on 2.54 mm headers leave 1.04 mm between pads
+PASS outline_104x92_mm
+PASS routes_only_on_two_copper_layers
+PASS known_route_counts
+PASS all_copper_segments_at_least_1mm
+PASS two_1p4_by_0p6_via_stitches
+PASS default_track_and_clearance_rules_1mm
+PASS zone_clearance_1mm
+PASS 57_electrical_th_holes_and_4_mount_holes
+PASS header_pads_have_1mm_drill_and_1p5mm_lands
+PASS header_copper_gap_at_least_1mm
+PASS minimum_component_annular_land_0p25mm
+PASS expected_component_drill_counts

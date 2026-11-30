@@ -1,0 +1,13 @@
+CLIMASMART ESP32 REV A - R9 RELEASE QA
+KiCad: 10.0.8
+Board: 104 x 92 mm; double copper; all drill hits NPTH.
+All-NPTH drill hits: 63
+All-NPTH hole distribution: 0.60 mm x 2, 0.80 mm x 11, 1.00 mm x 42, 1.60 mm x 4, 3.20 mm x 4
+Electrical drill centers exposed in F.Mask: 59/59 PASS
+Electrical drill centers exposed in B.Mask: 59/59 PASS
+DRC: 0 violations; 0 unconnected pads; 0 footprint errors.
+ERC: 0 errors; 0 warnings.
+Static layout audit: see layout_audit_R9_final.txt (all checks PASS).
+Netlist: see netlist_connections_R9.txt; the sole F.Cu segment is /3V3 between the two stitch vias.
+Physical fit and powered functional test: not performed; requires actual parts, board, and assembly.
+Factory acceptance still required for no-PTH assembly, bottom-side component soldering, both-face manual stitch-wire soldering, and 0.25 mm radial annulus on 2.54 mm NPTH headers.

@@ -1,0 +1,22 @@
+Reference,Quantity,Part,Package / footprint details,Function / notes
+J1,1,2-pin 5.08mm screw terminal,"5.08mm pitch; 1.60mm drill; solder lead from B.Cu copper land",10-16V DC input; pin 1 positive and pin 2 GND
+D0,1,1N5822 Schottky diode,"DO-201AD axial; 15.24mm lead span; 1.60mm drill; solder from B.Cu",Series reverse-polarity protection; anode to J1 positive and cathode to J5 IN
+J5,1,Fixed 5V buck module,"IN/GND/OUT pin order; board header 1x3 at 2.54mm; 1.00mm drills",FARESPCB FB-0077 suggested; verify actual pin spacing and body fit before assembly
+C1,1,220uF electrolytic capacitor,"Radial; 25V or higher; 2.50mm lead pitch; 0.80mm drills",12V input bulk filtering; polarity matters
+C2,1,100nF ceramic capacitor,"Through-hole disc; 35V or higher; 2.50mm lead pitch; 0.80mm drills",Input high-frequency bypass
+C3,1,220uF electrolytic capacitor,"Radial; 10V or higher; 2.50mm lead pitch; 0.80mm drills",5V rail bulk filtering; polarity matters
+R3,1,4.7k resistor,"1206 SMD; mount on B.Cu side",DHT DATA pull-up to 3V3
+R4,1,1.0k resistor,"1206 SMD; mount on B.Cu side",Water sensor signal series resistor
+R5,1,100k resistor,"1206 SMD; mount on B.Cu side",Water ADC pulldown
+C4,1,100nF capacitor,"1206 SMD; mount on B.Cu side",Water ADC low-pass filter
+R6,1,2.2k resistor,"1206 SMD; mount on B.Cu side",2N3904 base resistor
+R7,1,100k resistor,"1206 SMD; mount on B.Cu side",Relay driver base pulldown
+R8,1,1.0k resistor,"1206 SMD; mount on B.Cu side",GPIO18 status LED current limit
+Q1,1,2N3904 NPN transistor,"TO-92 E-B-C schematic pin order; board pitch 2.54mm; 0.80mm drills",Low-side relay module input driver; check vendor lead order
+LED1,1,3mm green LED,"Through-hole; 2.54mm pitch; 0.90mm drills",Lights on GPIO18 command only
+J2,1,1x3 male header,"2.54mm pitch; 1.00mm drills",5V relay module: IN / GND / +5V; select Active-Low trigger variant
+J3,1,1x3 male header,"2.54mm pitch; 1.00mm drills",External DHT22: DATA / GND / 3V3; leave NC open
+J4,1,1x3 male header,"2.54mm pitch; 1.00mm drills",External analog water sensor: SIG / GND / 3V3
+J6,1,1x15 female socket,"2.54mm pitch; one ESP32 row; 1.00mm drills",ESP32 DevKit left row; exact clone/mechanical fit must be checked
+J7,1,1x15 female socket,"2.54mm pitch; second ESP32 row; 1.00mm drills",ESP32 DevKit right row; row spacing 25.4mm
+H1-H4,4,M3 mounting holes,"3.20mm unplated drill",Mechanical mounting only; no electrical net

@@ -1,0 +1,26 @@
+R9 schematic netlist pin map (KiCad XML export)
+C1: 1:/VIN_PROT, 2:/GND
+C2: 1:/VIN_PROT, 2:/GND
+C3: 1:/5V, 2:/GND
+C4: 1:/WATER_ADC, 2:/GND
+D0: 1:/VIN_PROT, 2:/VIN_RAW
+J1: 1:/VIN_RAW, 2:/GND
+J2: 1:/RELAY_IN, 2:/GND, 3:/5V
+J3: 1:/DHT_DATA, 2:/GND, 3:/3V3
+J4: 1:/WATER_OUT, 2:/GND, 3:/3V3
+J5: 1:/VIN_PROT, 2:/GND, 3:/5V
+J6: 1:unconnected-(J6-Pin_1-Pad1), 10:unconnected-(J6-Pin_10-Pad10), 11:unconnected-(J6-Pin_11-Pad11), 12:unconnected-(J6-Pin_12-Pad12), 13:unconnected-(J6-Pin_13-Pad13), 14:/GND, 15:/5V, 2:unconnected-(J6-Pin_2-Pad2), 3:unconnected-(J6-Pin_3-Pad3), 4:/WATER_ADC, 5:unconnected-(J6-Pin_5-Pad5), 6:unconnected-(J6-Pin_6-Pad6), 7:unconnected-(J6-Pin_7-Pad7), 8:unconnected-(J6-Pin_8-Pad8), 9:unconnected-(J6-Pin_9-Pad9)
+J7: 1:unconnected-(J7-Pin_1-Pad1), 10:unconnected-(J7-Pin_10-Pad10), 11:unconnected-(J7-Pin_11-Pad11), 12:unconnected-(J7-Pin_12-Pad12), 13:unconnected-(J7-Pin_13-Pad13), 14:/GND, 15:/3V3, 2:unconnected-(J7-Pin_2-Pad2), 3:unconnected-(J7-Pin_3-Pad3), 4:unconnected-(J7-Pin_4-Pad4), 5:unconnected-(J7-Pin_5-Pad5), 6:unconnected-(J7-Pin_6-Pad6), 7:/RELAY_CMD, 8:/DHT_DATA, 9:unconnected-(J7-Pin_9-Pad9)
+LED1: 1:/GND, 2:/LED_ANODE
+Q1: 1:/GND, 2:/RELAY_BASE, 3:/RELAY_IN
+R3: 1:/DHT_DATA, 2:/3V3
+R4: 1:/WATER_OUT, 2:/WATER_ADC
+R5: 1:/WATER_ADC, 2:/GND
+R6: 1:/RELAY_CMD, 2:/RELAY_BASE
+R7: 1:/RELAY_BASE, 2:/GND
+R8: 1:/RELAY_CMD, 2:/LED_ANODE
+TP1: 1:/5V
+TP3: 1:/GND
+
+F.Cu track segments: [(('60.8', '53.56'), ('69', '53.56'), '/3V3')]
+Via locations/nets: [(('69', '53.56'), '/3V3'), (('60.8', '53.56'), '/3V3')]

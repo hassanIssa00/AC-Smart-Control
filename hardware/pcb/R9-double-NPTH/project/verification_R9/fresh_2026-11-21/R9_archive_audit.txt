@@ -1,0 +1,22 @@
+R9 print ZIP audit (2026-11-21)
+Archive: ClimaSmart_ESP32_RevA_PRINT_READY_R9_DOUBLE_LAYER_NPTH_2026-11-19.zip
+SHA256: 4d8813797aed4af5463a07d8ec22fa8dd4713ccfbed007a82de6daa4fc2885b9
+Contents: 11 files
+Drill distribution: {0.6: 2, 0.8: 11, 1.0: 42, 1.6: 4, 3.2: 4}
+Electrical hole centers: 59
+PASS ZIP CRC
+PASS SHA256 ClimaSmart_ESP32_RevA-ALL_NPTH.drl
+PASS SHA256 ClimaSmart_ESP32_RevA-B_Cu.gbr
+PASS SHA256 ClimaSmart_ESP32_RevA-B_Mask.gbr
+PASS SHA256 ClimaSmart_ESP32_RevA-B_Silkscreen.gbr
+PASS SHA256 ClimaSmart_ESP32_RevA-Edge_Cuts.gbr
+PASS SHA256 ClimaSmart_ESP32_RevA-F_Cu.gbr
+PASS SHA256 ClimaSmart_ESP32_RevA-F_Mask.gbr
+PASS SHA256 ClimaSmart_ESP32_RevA-F_Silkscreen.gbr
+PASS SHA256 R9_Fabrication_Notes.txt
+PASS SHA256 R9_Factory_Note_AR.txt
+PASS F_Mask opens all 59 electrical drill centers
+PASS B_Mask opens all 59 electrical drill centers
+PASS 63 drill hits with expected all-hole distribution
+PASS all-hole NPTH fabrication note present
+Overall: PASS

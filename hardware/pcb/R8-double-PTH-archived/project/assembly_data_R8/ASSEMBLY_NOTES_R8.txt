@@ -1,0 +1,18 @@
+ClimaSmart ESP32 Rev A - R8 supplementary assembly data
+
+This file and the separate assembly-data ZIP are for the factory only if it also provides PCBA/assembly. They do not replace the R8 PCB fabrication ZIP.
+
+Assembly files:
+- BOM_R8.csv: board-mounted parts and notes.
+- pick_place_R8.csv: KiCad placement output in millimeters, relative to the drill/file origin, both board sides included.
+- ClimaSmart_ESP32_RevA-B_Paste.gbp: bottom-side solder-paste artwork for the 1206 SMD passives.
+
+Placement and side details:
+- Seven 1206 SMD parts (R3-R8 and C4) are on the bottom (B.Cu) side; use the B.Paste stencil for these parts.
+- Through-hole components and ESP32 sockets are mounted from the top (F.Cu) side and soldered from the B.Cu side through plated holes.
+- The 30-pin ESP32 DevKit plugs into sockets J6/J7 and is not included as a soldered part in the placement file.
+- The relay module, DHT22 and water-level sensor are off-board and connect by wires to J2/J3/J4; only the PCB headers are populated.
+- H1-H4 are mechanical mounting holes and are not populated components.
+- Follow polarity/orientation marks and the BOM; verify the purchased ESP32 clone, buck module and 2N3904 lead order before assembly.
+
+Please confirm that your assembly process supports bottom-side SMD plus top-side through-hole assembly and that the placement coordinates align with the supplied Gerbers before starting.

@@ -1,0 +1,25 @@
+ClimaSmart ESP32 Rev A - R7 single-copper layout audit
+Board: 104.000 x 92.000 mm
+Tracks: 69; copper layer counts: {'B.Cu': 69}
+Minimum track width: 1.000 mm
+Board minimum clearance rule: 1.000 mm
+Board minimum track rule: 1.000 mm
+Default netclass clearance/track: 1.000/1.000 mm
+Default zone clearance: 1.000 mm
+Default via diameter/drill: 1.400/0.600 mm
+Vias: 0; zones: 2; zone copper layers: {'B.Cu': 2}
+Drilled pads: 61; pad attributes: {0: 57, 3: 4}
+Note: the 57 electrical through-hole pads retain copper lands in the KiCad model; the manufacturing notes require every drilled hole to remain unplated.
+PASS all_track_segments_on_B_Cu
+PASS no_vias
+PASS all_tracks_at_least_1mm
+PASS board_clearance_rule_at_least_1mm
+PASS board_track_rule_at_least_1mm
+PASS default_netclass_clearance_at_least_1mm
+PASS default_netclass_track_width_at_least_1mm
+PASS default_zone_clearance_at_least_1mm
+PASS default_via_dimensions_at_least_1_4_and_0_6mm
+PASS no_F_Cu_zones
+PASS all_SMD_pads_on_B_Cu
+PASS outline_104x92mm
+PASS 61_mechanical_holes

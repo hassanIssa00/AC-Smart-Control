@@ -1,0 +1,31 @@
+# Keep KiCad manufacturing/source assets byte-for-byte stable in clones and archives.
+*.pdf binary
+*.zip binary
+*.xlsx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ttf binary
+*.gbr -text
+*.gbl -text
+*.gm1 -text
+*.drl -text
+*.gbrjob -text
+*.kicad_pcb -text
+*.kicad_sch -text
+*.kicad_pro -text
+*.kicad_mod -text
+*.kicad_sym -text
+*.kicad_wks -text
+*.kicad_dru -text
+*.kicad_prl -text
+*.kicad_pro-bak -text
+*.kicad_pcb-bak -text
+*.kicad_sch-bak -text
+*.kicad_sym-bak -text
+*.kicad_pro.lck -text
+*.kicad_pcb.lck -text
+*.kicad_sch.lck -text
+*.kicad_sym.lck -text
+
+* whitespace=cr-at-eol

@@ -1,0 +1,15 @@
+Compact R7 review candidate layout audit
+Board: 99.000 x 82.000 mm
+Track segments: 69; minimum width: 1.000 mm
+Vias: 0
+Clearance rule: 1.000 mm
+Drilled pads: 61
+Mount holes: {'H2': (94.5, 4.5), 'H4': (94.5, 77.5), 'H3': (4.5, 77.5), 'H1': (4.5, 4.5)}
+PASS outline_is_99x82
+PASS all_segments_on_B_Cu
+PASS all_segments_at_least_1mm
+PASS no_vias
+PASS board_clearance_rule_at_least_1mm
+PASS mount_holes_symmetric
+PASS 61_drilled_pads
+PASS false_stitch_silkscreen_removed

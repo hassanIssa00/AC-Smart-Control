@@ -1,0 +1,333 @@
+(footprint "J1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Terminal Block CUI TB007-508-02, 2 pins, pitch 5.08mm, size 10.8x10.2mm, drill diameter 1.6mm, pad diameter 2.4mm, https://www.cuidevices.com/product/resource/tb007-508.pdf")
+	(tags "THT Terminal Block CUI TB007-508-02 pitch 5.08mm size 10.8x10.2mm drill 1.6mm pad 2.4mm")
+	(property "Reference" "REF**"
+		(at 2.84 -6.02 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "aa498db2-612a-4ce1-a872-4b36dab75c1f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "12V DC INPUT"
+		(at 2.84 6.47 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "56b38623-8dc8-4371-a7a6-11764a224137")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eae12b79-45fc-4372-be36-d69f17766e4f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "57ddbbc7-daf8-4ff0-b99a-0abe38287b77")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "terminal_block/CUI"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c8299919-e5f9-4935-ad3b-6edc8cc118a5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -3.04 -5.4)
+		(end 8.72 5.85)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "483bae5d-d1f6-42fc-b097-8067fcf37684")
+	)
+	(fp_line
+		(start -2.66 -5.02)
+		(end 8.34 -5.02)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2b4175e8-c6a0-4625-8fb8-0e44c15b017f")
+	)
+	(fp_line
+		(start -2.66 -3.4)
+		(end 8.34 -3.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ede071dd-eb05-43aa-936d-d6ba2f0af3d4")
+	)
+	(fp_line
+		(start -2.66 4.35)
+		(end 8.34 4.35)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b73bf663-0a55-4e7d-af11-9377c68519f0")
+	)
+	(fp_line
+		(start -2.66 5.47)
+		(end -2.66 -5.02)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2c804e3d-558a-4098-9a16-e54adc6d1b38")
+	)
+	(fp_line
+		(start -2.54 -4.9)
+		(end 8.22 -4.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ed2e65f0-7ef8-4e10-be4a-8c14fda9a8b5")
+	)
+	(fp_line
+		(start -2.54 -3.4)
+		(end 8.22 -3.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0a0390ae-626d-4628-83a1-391cb5c5ec24")
+	)
+	(fp_line
+		(start -2.54 4.35)
+		(end -2.54 -4.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e5409b39-e77f-492d-8f6a-cdff38820404")
+	)
+	(fp_line
+		(start -2.54 4.35)
+		(end 8.22 4.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "619cb344-a92e-453b-b70a-568c6a39c80f")
+	)
+	(fp_line
+		(start -1.54 5.35)
+		(end -2.54 4.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2fc9cda1-2532-4084-9600-ee39ce6bb181")
+	)
+	(fp_line
+		(start -0.3 5.47)
+		(end -2.66 5.47)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ffdd37d2-b346-4aa0-a4f6-856c9c116511")
+	)
+	(fp_line
+		(start 1.177 -1.403)
+		(end -1.403 1.177)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1951f64a-1801-4ea7-abd0-ddcad1c88673")
+	)
+	(fp_line
+		(start 1.403 -1.177)
+		(end -1.177 1.403)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d5d442f3-ac97-4743-a95b-fc9f9d1c30c7")
+	)
+	(fp_line
+		(start 6.257 -1.403)
+		(end 3.677 1.177)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b3363f87-64a0-42c9-9b09-cf674d969c4a")
+	)
+	(fp_line
+		(start 6.483 -1.177)
+		(end 3.903 1.403)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "95ffdf65-f5c4-46f8-bbd6-34d5dd76673e")
+	)
+	(fp_line
+		(start 8.22 -4.9)
+		(end 8.22 5.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "acd614be-edd9-4f6e-a55d-2203e998bf22")
+	)
+	(fp_line
+		(start 8.22 5.35)
+		(end -1.54 5.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d09e79b6-3bdb-46df-8768-8ea1ae2ebd10")
+	)
+	(fp_line
+		(start 8.34 -5.02)
+		(end 8.34 5.47)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b8fff4dc-291c-47e7-a28c-6f25329ebe15")
+	)
+	(fp_line
+		(start 8.34 5.47)
+		(end 0.3 5.47)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f9f54ecb-a725-4d85-b2fb-ea2e2a047042")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 1.85 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "32e4c98a-df55-4046-9082-d36d56dc75bc")
+	)
+	(fp_circle
+		(center 5.08 0)
+		(end 6.93 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c3bbf3c8-95d4-46c1-b71b-3eba21322e1b")
+	)
+	(fp_poly
+		(pts
+			(xy 0 5.47) (xy 0.44 6.08) (xy -0.44 6.08)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "233f99ad-e6b0-43da-9f87-d0e7e782c25b")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.84 0.225 0)
+		(layer "F.Fab")
+		(uuid "beb3b449-fc6c-4c48-850e-2045b7388966")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 2.4 2.4)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.104167)
+		(uuid "4cf7f839-1b93-46c4-9404-72c5ba20f4ac")
+	)
+	(pad "2" thru_hole circle
+		(at 5.08 0)
+		(size 2.4 2.4)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6f14d414-f61e-4955-b3ea-0f22222c0e15")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/TerminalBlock_CUI.3dshapes/TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
